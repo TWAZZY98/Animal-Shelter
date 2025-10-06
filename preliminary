@@ -1,0 +1,30 @@
+Amimal Shelter softwere
+
+"The Story"
+
+-classes
+  -Animal shelter
+  -Animals
+  -Care takers
+  -Bank 
+
+Animal shelter class will contain an array of animal objects
+and an array of care taker objects, it will also hold the bank class whitch will 
+menage the budget of the shelter(dontations, salaries, animal feed, and other expences)
+
+Animal objects will contain:
+  -id (int)
+  -species (string)
+  -age (int)
+
+Care taker objects will contain:
+  -ID(int)
+  -array of Animal objects of size 4 to indicate which animals they take care of (max 4)
+  -salary(int)
+
+Bank objects will contain:
+  -ammount of money in the bank(int)
+  -abliity to take donations
+  -ability to pay staff
+  
+
